@@ -7,7 +7,7 @@ A real-time market data pipeline that ingests stock and cryptocurrency prices, p
 ```
 ┌─────────────────┐     ┌─────────────┐     ┌─────────────────┐     ┌────────────┐     ┌─────────┐
 │  Market APIs    │────▶│   Kafka     │────▶│  Spark Stream   │────▶│ PostgreSQL │────▶│ Grafana │
-│ (Yahoo/CoinGecko)│     │  Producer   │     │   Processor     │     │            │     │         │
+│ (Yahoo/CoinGecko)│    │  Producer   │     │   Processor     │     │            │     │         │
 └─────────────────┘     └─────────────┘     └─────────────────┘     └────────────┘     └─────────┘
 ```
 
@@ -32,7 +32,7 @@ A real-time market data pipeline that ingests stock and cryptocurrency prices, p
 
 ```bash
 # Clone and navigate to project
-cd Project-2
+cd Real-Time-Stock-Crypto-Tracker
 
 # Copy environment configuration
 cp .env.example .env
